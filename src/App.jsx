@@ -12,7 +12,6 @@ function App() {
 
   return (
     <>
-     <h1>welcome</h1>
      <Header />
       <Routes>       
         <Route path='/' element={<Home />} />
