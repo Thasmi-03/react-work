@@ -1,8 +1,9 @@
 import React from 'react'
 
 function About() {
-  return (
+  return (<>
     <div className='main'>About Page</div>
+    </>
   )
 }
 

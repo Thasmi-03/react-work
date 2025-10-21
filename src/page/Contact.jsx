@@ -1,8 +1,9 @@
 import React from 'react'
 
 function Contact() {
-  return (
+  return (<>
     <div className='main'>Contact Page</div>
+    </>
   )
 }
 
