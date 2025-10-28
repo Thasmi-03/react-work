@@ -19,7 +19,7 @@ function App() {
         <Route path='/contact' element={<Contact />} />
         <Route path='/*' element={<Notfound />} />
       </Routes>
-        <Footer />
+      <Footer />
      
     </>
   )
